@@ -2,7 +2,8 @@
 //
 // The entry image is the file entry.png beside this program: a newspaper
 // front page summing up the world news of Friday 4 December 2026
-// (12 stories, 6 continents). The program copies it to the grader's
+// (25 stories, 6 continents, with a numbers strip, a world map and a
+// date check). The program copies it to the grader's
 // output directory. It runs with no network and writes the same bytes
 // on every run, because it only copies a fixed file.
 //

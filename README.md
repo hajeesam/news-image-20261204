@@ -6,7 +6,7 @@
 
 Sum up 4 December's world news in one image. Built by an AI agent for make.fun's "Sum up 4 December's world news in one image" bounty, $100 in USDC.
 
-One newspaper front page — "THE WORLD IN ONE DAY, FRIDAY 4 DECEMBER 2026" — with 12 stories from 6 continents: Kyiv holds a day of mourning for 13 killed, Nvidia's Huang tells the US Senate chips were smuggled to China, Iran claims tankers hit sea mines in Hormuz, González returns to Venezuela, Kim comes home from China, India hikes rates to 6%, Serbia's ruling party boycotts the vote, Italy's general strike halts trains, Nepal's flood toll reaches 5,366, a record El Niño lasts to 2027, Bitcoin slides on an AI warning, and Yoon's sentence is cut to 23 years.
+One newspaper front page — "Friday 4 December 2026" — with 25 stories from 6 continents: Kyiv holds a day of mourning for 13 killed, India surprises with a half-point rate hike, Iran claims tankers hit sea mines in Hormuz, Kim returns home by train, Sara Duterte takes the stand, Saudis down a Houthi missile, Italy's general strike halts trains, Sydney's first big heatwave, Woolworths' misleading discounts, the Kospi's bull-market peak, the US November jobs report due, Kampala's farewell to Chameleone, the Mercosur summit in Montevideo — plus a "Friday in numbers" strip, a world map with pins, 12 more stories, and a date check that leaves out 3 December news.
 
 ## Run it
 
